@@ -72,8 +72,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 This theme was created for the Hermes Dashboard Hackathon - Theme Track.
 
-**Prize**: $350 in OpenRouter credits for the best theme!
-
 ---
 
 Built with ❤️ for night owls everywhere.
